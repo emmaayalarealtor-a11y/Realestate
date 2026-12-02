@@ -293,3 +293,23 @@ body::after { opacity: .05; }
 @media (max-width: 900px) { .stats-row { grid-template-columns: 1fr 1fr; } }
 
 @media (min-width: 901px) { .nav-links { gap: 22px; font-size: .82rem; } }
+
+/* Magazine flipbook */
+.flip { position: relative; }
+.flip-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; scrollbar-width: none; background: var(--linen); box-shadow: 0 30px 60px rgba(30,29,26,.18); }
+.flip-track::-webkit-scrollbar { display: none; }
+.flip-page { flex: 0 0 100%; scroll-snap-align: start; }
+.flip-page img { width: 100%; height: auto; display: block; }
+@media (min-width: 900px) {
+  .flip { max-width: 1100px; margin: 0 auto; }
+  .flip-page { flex: 0 0 50%; }
+  .flip-page:nth-child(odd) img { box-shadow: inset -20px 0 30px rgba(0,0,0,.08); }
+}
+.flip-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%; border: none; background: rgba(244,239,230,.92); color: var(--ink); font-size: 1.2rem; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+.flip-btn:hover { background: var(--bone); }
+.flip-btn.prev { left: -24px; }
+.flip-btn.next { right: -24px; }
+@media (max-width: 899px) { .flip-btn.prev { left: 8px; } .flip-btn.next { right: 8px; } }
+.flip-bar { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; max-width: 1100px; margin: 26px auto 10px; }
+.flip-bar #count { font-family: var(--serif); font-size: 1.5rem; }
+.flip-bar .hint { font-size: .85rem; color: var(--muted); }
