@@ -23,5 +23,17 @@
   </script>
   <!-- Follow Up Boss Pixel: paste the tracking code from FUB (Admin > Integrations > Follow Up Boss Pixel) into _includes/fub-pixel.html -->
   {% include fub-pixel.html %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "{{ site.agent.name }}",
+    "url": "{{ site.url }}{{ site.baseurl }}/",
+    "areaServed": [{"@type": "State", "name": "Tennessee"}, {"@type": "Place", "name": "East Tennessee"}],
+    "description": "{{ site.description }}"{% unless site.agent.phone contains '[' %},
+    "telephone": "{{ site.agent.phone }}"{% endunless %}{% unless site.agent.email contains '[' %},
+    "email": "{{ site.agent.email }}"{% endunless %}
+  }
+  </script>
 </body>
 </html>

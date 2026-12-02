@@ -1,0 +1,90 @@
+---
+layout: default
+title: Commercial Real Estate & Business Brokerage | East Tennessee
+description: Commercial real estate and business brokerage in East Tennessee. Selling, buying, or leasing commercial property, or selling your business, with marketing that gets results.
+---
+{% assign a = site.agent %}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Commercial</p>
+    <h1>Commercial &amp; <em>business brokerage</em></h1>
+    <p>I've done marketing for businesses. Now let me do it for your property or your business.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Why work with me</p>
+      <h2 class="callout" style="font-size:clamp(2.2rem,4vw,3.4rem)">Marketing is what I do.</h2>
+      <p style="color:var(--soft);margin-bottom:18px">I have a background in marketing from ETSU, and I've done marketing for businesses. I also spend a lot of time with East Tennessee founders and business owners, telling their stories and learning what makes them work.</p>
+      <p style="color:var(--soft);margin-bottom:28px">When I take on your property or business, you get a real marketing plan, a price based on data, and someone who works hard to get it in front of the right buyers.</p>
+      <a href="#commercial-contact" class="btn btn-solid">Talk to me about your property</a>
+    </div>
+    <div class="photo ph-glass"><span class="photo-label">[commercial property photo]</span></div>
+  </div>
+</section>
+
+<section class="bg-linen">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Services</p>
+      <h2>What I can help with</h2>
+    </div>
+    <div class="services">
+      <a href="#commercial-contact" class="service">
+        <span class="num">01</span>
+        <h3>Selling</h3>
+        <p>Retail, office, land, and mixed-use. Pricing backed by data and marketing built to reach serious buyers and investors.</p>
+        <span class="go">Let's talk →</span>
+      </a>
+      <a href="#commercial-contact" class="service">
+        <span class="num">02</span>
+        <h3>Buying</h3>
+        <p>Looking for a space to open, grow, or invest in? I'll help you find the right property and negotiate the deal.</p>
+        <span class="go">Let's talk →</span>
+      </a>
+      <a href="#commercial-contact" class="service">
+        <span class="num">03</span>
+        <h3>Leasing</h3>
+        <p>Finding tenants for your space, or finding the right space for your business.</p>
+        <span class="go">Let's talk →</span>
+      </a>
+      <a href="#commercial-contact" class="service">
+        <span class="num">04</span>
+        <h3>Business sales</h3>
+        <p>Ready to sell your business? I'll help you tell its story, reach qualified buyers, and handle the process with discretion.</p>
+        <span class="go">Let's talk →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="commercial-contact">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Tell me about your property or business.</h2>
+      <p>Every deal is different. Send me the basics and I'll follow up to talk through your goals.</p>
+      <ul class="contact-list">
+        <li>{{ a.phone }}</li>
+        <li>{{ a.email }}</li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;font-family:var(--serif);font-size:2rem&quot;>Thanks. I\'ll be in touch soon.</p>';">
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="tel" name="phone" placeholder="Phone (optional)" />
+      <select name="interest">
+        <option>What are you looking to do?</option>
+        <option>Sell commercial property</option>
+        <option>Buy commercial property</option>
+        <option>Lease a space</option>
+        <option>Sell my business</option>
+        <option>Buy a business</option>
+      </select>
+      <textarea name="message" placeholder="Tell me about the property or business"></textarea>
+      <button type="submit" class="btn btn-solid">Send</button>
+    </form>
+  </div>
+</section>
