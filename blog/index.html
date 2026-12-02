@@ -1,0 +1,26 @@
+---
+layout: default
+title: Blog
+description: Real estate tips, market updates, and stories from Emma Ayala, Realtor.
+---
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">The Blog</p>
+    <h1>Market Insights &amp; Stories</h1>
+    <p>Buying and selling tips, local market updates, and real stories from the neighborhoods I love.</p>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="post-grid">
+      {% for post in site.posts %}
+      <a href="{{ post.url | relative_url }}" class="post-card">
+        <p class="eyebrow">{{ post.category | default: "Real Estate Tips" }} · {{ post.date | date: "%b %-d, %Y" }}</p>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 160 }}</p>
+        <span class="more">Read More →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

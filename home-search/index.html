@@ -1,0 +1,35 @@
+---
+layout: default
+title: Home Search
+description: Search homes for sale with Emma Ayala as your agent.
+---
+{% assign a = site.agent %}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Find Your Home</p>
+    <h1>Search Homes for Sale</h1>
+    <p>Browse every home on the market, and have a local expert on your side when you find the one.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="search-grid">
+      <div class="search-card">
+        <p class="eyebrow">Browse on Zillow</p>
+        <h3>Search with Me as Your Agent</h3>
+        <p>Search homes on Zillow through my link. When you find one you love, I'll be your agent for tours, offers, and everything after.</p>
+        <a href="{{ a.zillow_url }}" class="btn btn-gold" target="_blank" rel="noopener">Start Your Search</a>
+      </div>
+      <div class="search-card">
+        <p class="eyebrow">Personal Search</p>
+        <h3>Let Me Search for You</h3>
+        <p>Tell me what you're looking for, and I'll send you new listings that match, sometimes before they hit the big sites.</p>
+        <a href="{{ '/#contact' | relative_url }}" class="btn btn-dark">Tell Me What You Want</a>
+      </div>
+    </div>
+
+    <!-- IDX: when you sign up with an IDX provider, paste their embed code here
+         to show live MLS listings directly on this page. -->
+  </div>
+</section>

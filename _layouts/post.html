@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-hero">
+    <div class="container narrow">
+      <p class="eyebrow">{{ page.category | default: "Real Estate Tips" }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="post-meta">By {{ site.agent.name }} · {{ page.date | date: "%B %-d, %Y" }}</p>
+    </div>
+  </header>
+  <div class="container narrow post-body">
+    {{ content }}
+    <div class="post-cta">
+      <h3>Have questions about buying or selling?</h3>
+      <p>I'm happy to talk through your situation, no pressure.</p>
+      <a href="{{ '/#contact' | relative_url }}" class="btn btn-gold">Let's Connect</a>
+    </div>
+    <p><a href="{{ '/blog/' | relative_url }}">← Back to all posts</a></p>
+  </div>
+</article>

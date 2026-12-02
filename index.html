@@ -1,112 +1,103 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emma Ayala | Realtor</title>
-  <meta name="description" content="Emma Ayala, Realtor. Helping buyers and sellers find their next home." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-
-  <header class="site-header">
-    <nav class="container nav">
-      <a href="#" class="logo">Emma Ayala<span>.</span></a>
-      <ul class="nav-links">
-        <li><a href="#services">Buy &amp; Sell</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <a href="#contact" class="nav-cta">Let's Talk</a>
-    </nav>
-  </header>
-
-  <section class="hero">
-    <div class="container hero-inner">
-      <p class="eyebrow">Realtor · [Your City / Area]</p>
-      <h1>Finding the place you'll love to call home.</h1>
-      <p>Whether you're buying your first home, upsizing, or selling for top dollar, I'll guide you through every step with honesty, local knowledge, and a plan built around you.</p>
+---
+layout: default
+title: Emma Ayala | Realtor
+description: Emma Ayala, Realtor. Buy or sell your home with a local expert who puts you first.
+---
+{% assign a = site.agent %}
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <p class="eyebrow">Realtor · {{ a.area }}</p>
+      <h1>Your next chapter starts at home.</h1>
+      <p>Whether you're buying your first home, moving up, or selling for top dollar, I'll guide you through every step with honesty, local expertise, and a plan built around you.</p>
       <div class="btn-row">
-        <a href="#contact" class="btn btn-gold">Schedule a Consultation</a>
-        <a href="#services" class="btn btn-outline">How I Can Help</a>
+        <a href="{{ a.zillow_url }}" class="btn btn-gold" target="_blank" rel="noopener">Search Homes with Me</a>
+        <a href="{{ '/home-equity-calculator/' | relative_url }}" class="btn btn-ghost">What's My Equity?</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="services">
-    <div class="container">
-      <div class="section-head">
-        <h2>How I Can Help</h2>
-        <p>Real estate is one of the biggest decisions you'll make. My job is to make it feel simple.</p>
-      </div>
-      <div class="cards">
-        <div class="card">
-          <div class="icon">🏡</div>
-          <h3>Buying a Home</h3>
-          <p>From pre-approval to closing day, I'll help you find the right home, negotiate the best price, and avoid surprises along the way.</p>
-        </div>
-        <div class="card">
-          <div class="icon">📈</div>
-          <h3>Selling Your Home</h3>
-          <p>Smart pricing, standout marketing, and strong negotiation to get your home sold quickly and for the best possible price.</p>
-        </div>
-        <div class="card">
-          <div class="icon">🔑</div>
-          <h3>First-Time Buyers</h3>
-          <p>New to the process? I'll walk you through everything in plain language so you feel confident at every step.</p>
-        </div>
-      </div>
+<section id="about" class="about">
+  <div class="container about-grid">
+    <div class="portrait">[Your headshot goes here]</div>
+    <div>
+      <p class="eyebrow">Meet Emma</p>
+      <h2>A realtor who treats your move like it's her own.</h2>
+      <p>[A few sentences about you: how long you've been in real estate, why you love it, and what makes working with you different.]</p>
+      <p>[The neighborhoods you know best, your brokerage, languages you speak, and any designations or specialties.]</p>
+      <a href="#contact" class="btn btn-dark">Let's Connect</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="about" class="about">
-    <div class="container about-grid">
-      <div class="portrait">[Your headshot goes here]</div>
-      <div>
-        <p class="eyebrow">Meet Your Realtor</p>
-        <h2>Hi, I'm Emma.</h2>
-        <p>[A few sentences about you: how long you've been in real estate, why you love it, and what makes you different.]</p>
-        <p>[The neighborhoods you know best, your brokerage, and any languages you speak or specialties you have.]</p>
-        <div class="stats">
-          <div class="stat"><strong>[#]</strong><span>Homes Sold</span></div>
-          <div class="stat"><strong>[#]</strong><span>Years Experience</span></div>
-        </div>
-      </div>
+<section class="bg-ivory">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Explore</p>
+      <h2>How I Can Help</h2>
+      <p>Real estate is one of the biggest decisions you'll make. My job is to make it feel simple.</p>
     </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <div class="contact-box">
-        <div>
-          <h2>Let's find your next move.</h2>
-          <p>Have a question or ready to get started? Reach out anytime and I'll get back to you quickly.</p>
-          <ul class="contact-list">
-            <li>📞 <span>[Your phone number]</span></li>
-            <li>✉️ <span>[Your email]</span></li>
-            <li>📍 <span>[Your brokerage &amp; office address]</span></li>
-          </ul>
-        </div>
-        <form onsubmit="event.preventDefault(); this.innerHTML='<p>Thanks! This form will be connected to your email soon.</p>';">
-          <input type="text" placeholder="Your name" required />
-          <input type="email" placeholder="Email address" required />
-          <input type="tel" placeholder="Phone (optional)" />
-          <textarea placeholder="How can I help?"></textarea>
-          <button type="submit">Send Message</button>
-        </form>
-      </div>
+    <div class="tiles">
+      <a href="{{ a.zillow_url }}" class="tile t1" target="_blank" rel="noopener">
+        <div><h3>Buy a Home</h3><p>Browse homes for sale and have me in your corner from first showing to closing day.</p><span>Start Searching →</span></div>
+      </a>
+      <a href="#contact" class="tile t2">
+        <div><h3>Sell Your Home</h3><p>Strategic pricing, standout marketing, and strong negotiation to get you top dollar.</p><span>Get a Free Consultation →</span></div>
+      </a>
+      <a href="{{ '/home-equity-calculator/' | relative_url }}" class="tile t3">
+        <div><h3>Home Equity</h3><p>See how much your home could be working for you, in under a minute.</p><span>Try the Calculator →</span></div>
+      </a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <footer>
-    <div class="container">
-      <p>© <span id="year"></span> Emma Ayala · Realtor · [Brokerage Name]</p>
+<section>
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">From the Blog</p>
+      <h2>Market Insights &amp; Stories</h2>
+      <p>Tips, local news, and real stories to help you make smart moves.</p>
     </div>
-  </footer>
+    <div class="post-grid">
+      {% for post in site.posts limit:3 %}
+      <a href="{{ post.url | relative_url }}" class="post-card">
+        <p class="eyebrow">{{ post.category | default: "Real Estate Tips" }}</p>
+        <h3>{{ post.title }}</h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 140 }}</p>
+        <span class="more">Read More →</span>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="btn-row center" style="margin-top:46px"><a href="{{ '/blog/' | relative_url }}" class="btn btn-dark">View All Posts</a></div>
+  </div>
+</section>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<section id="contact" class="bg-ivory">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Let's Connect</p>
+      <h2>Have a question or ready to get started?</h2>
+      <p>Reach out anytime. I'll get back to you quickly.</p>
+      <ul class="contact-list">
+        <li>📞 {{ a.phone }}</li>
+        <li>✉️ {{ a.email }}</li>
+        <li>📍 {{ a.office }}</li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault(); this.innerHTML='<p>Thank you! This form will be connected to email soon.</p>';">
+      <input type="text" placeholder="Your name" required />
+      <input type="email" placeholder="Email address" required />
+      <input type="tel" placeholder="Phone (optional)" />
+      <select>
+        <option>I'm interested in…</option>
+        <option>Buying a home</option>
+        <option>Selling my home</option>
+        <option>Buying and selling</option>
+        <option>Just exploring</option>
+      </select>
+      <textarea placeholder="How can I help?"></textarea>
+      <button type="submit" class="btn btn-gold">Send Message</button>
+    </form>
+  </div>
+</section>

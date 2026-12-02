@@ -1,0 +1,31 @@
+title: Emma Ayala | Realtor
+description: Emma Ayala, Realtor. Helping buyers and sellers in [Your City / Area] buy and sell with confidence.
+author: Emma Ayala
+url: "https://emmaayalarealtor-a11y.github.io"
+baseurl: "/Realestate"   # change to "" when you add a custom domain
+lang: en_US
+
+# Site-wide details (edit these and every page updates)
+agent:
+  name: Emma Ayala
+  area: "[Your City / Area]"
+  brokerage: "[Brokerage Name]"
+  phone: "[Your phone number]"
+  email: "[Your email]"
+  office: "[Office address]"
+  # Paste the link your Zillow QR code opens here:
+  zillow_url: "#"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+permalink: /blog/:title/
+markdown: kramdown
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md]
