@@ -9,12 +9,12 @@ lang: en_US
 agent:
   name: Emma Ayala
   area: "East Tennessee"
-  brokerage: "[Brokerage Name]"
-  phone: "[Your phone number]"
-  email: "[Your email]"
-  office: "[Office address]"
+  brokerage: "Property Executives"
+  phone: "(423) 830-5657"
+  email: "emmaayala.realtor@gmail.com"
+  office: "2694 Boones Creek Rd, Suite 4, Johnson City, TN 37615"
   # Paste the link your Zillow QR code opens here:
-  zillow_url: "#"
+  zillow_url: "https://www.zillow.com/profile/emmaayala%20realtor"
 
 plugins:
   - jekyll-seo-tag
