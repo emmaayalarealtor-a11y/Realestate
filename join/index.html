@@ -1,0 +1,93 @@
+---
+layout: default
+title: Become a Real Estate Agent in East Tennessee | Mentorship
+description: Thinking about getting into real estate in East Tennessee? Get mentorship from Emma Ayala and join the early list for her brokerage, opening in 2028.
+---
+{% assign a = site.agent %}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Join real estate</p>
+    <h1>Thinking about <em>real estate?</em></h1>
+    <p>Whether you're just curious, studying for your license, or newly licensed and figuring it out, I'd love to help you get started the right way.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Mentorship</p>
+      <h2 class="callout" style="font-size:clamp(2.2rem,4vw,3.4rem)">Learn from someone doing it every week.</h2>
+      <p style="color:var(--soft);margin-bottom:18px">I work with a new buyer almost every week, and I have a background in marketing from ETSU. I remember what it was like to start, and I know how much easier it is with someone in your corner.</p>
+      <ul class="checklist good">
+        <li>Honest answers about what the job is really like</li>
+        <li>Help figuring out your path to getting licensed</li>
+        <li>Marketing: building your brand, social media, and video</li>
+        <li>Working with buyers and sellers, from first call to closing</li>
+        <li>Building a business you're proud of</li>
+      </ul>
+      <a href="#join-form" class="btn btn-solid">Ask about mentorship</a>
+    </div>
+    <div class="photo ph-meadow"><span class="photo-label">[photo]</span></div>
+  </div>
+</section>
+
+<section class="bg-linen">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Getting started</p>
+      <h2>How to become an agent in Tennessee</h2>
+      <p>The basic path looks like this. Requirements can change, so always check the <a href="https://www.tn.gov/commerce/regboards/trec.html" target="_blank" rel="noopener" style="text-decoration:underline">Tennessee Real Estate Commission</a> for the current rules.</p>
+    </div>
+    <div class="services">
+      <div class="service"><span class="num">01</span><h3>Take the course</h3><p>Complete Tennessee's required pre-licensing education through an approved school.</p><span class="go"></span></div>
+      <div class="service"><span class="num">02</span><h3>Pass the exam</h3><p>Pass the state licensing exam and complete the other application requirements.</p><span class="go"></span></div>
+      <div class="service"><span class="num">03</span><h3>Pick a broker</h3><p>New agents work under a principal broker. Who you choose shapes how fast you learn.</p><span class="go"></span></div>
+      <div class="service"><span class="num">04</span><h3>Build your business</h3><p>Finish any required post-license education, then start building your client base.</p><span class="go"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-moss on-dark">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:0">
+      <p class="eyebrow">Coming in 2028</p>
+      <h2 style="color:var(--bone)">My brokerage <em>is on the way.</em></h2>
+      <p style="font-size:1.1rem">I'm planning to open my own brokerage in 2028. If you want to be part of it from the start, get on the early list. I'll keep you posted as plans come together.</p>
+      <p style="margin-top:26px"><a href="#join-form" class="btn btn-gold">Join the early list</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="join-form">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's talk about your future.</h2>
+      <p>Tell me where you are and what you're looking for. No pressure, and no question is too basic.</p>
+      <ul class="contact-list">
+        <li><a href="tel:4238305657">{{ a.phone }}</a></li>
+        <li><a href="mailto:{{ a.email }}">{{ a.email }}</a></li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;font-family:var(--serif);font-size:2rem&quot;>Thanks. I\'ll be in touch soon.</p>';">
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="tel" name="phone" placeholder="Phone (optional)" />
+      <select name="license_status">
+        <option>Where are you right now?</option>
+        <option>Just curious about real estate</option>
+        <option>Taking my pre-licensing course</option>
+        <option>Licensed, less than 2 years</option>
+        <option>Licensed, 2+ years</option>
+      </select>
+      <select name="interest">
+        <option>What are you interested in?</option>
+        <option>Mentorship</option>
+        <option>Early list for the 2028 brokerage</option>
+        <option>Both</option>
+      </select>
+      <textarea name="message" placeholder="Tell me a little about yourself"></textarea>
+      <button type="submit" class="btn btn-solid">Send</button>
+    </form>
+  </div>
+</section>

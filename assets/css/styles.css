@@ -291,3 +291,5 @@ body::after { opacity: .05; }
 .stats-row strong { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 3vw, 2.6rem); text-transform: uppercase; letter-spacing: .03em; line-height: 1.1; }
 .stats-row span { font-size: .85rem; color: var(--soft); }
 @media (max-width: 900px) { .stats-row { grid-template-columns: 1fr 1fr; } }
+
+@media (min-width: 901px) { .nav-links { gap: 22px; font-size: .82rem; } }
