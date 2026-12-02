@@ -1,29 +1,67 @@
 ---
 layout: default
 title: Journal
-description: Honest real estate tips, Tennessee local knowledge, and stories from Emma Ayala, Realtor.
+description: Emma Ayala's Tennessee journal. Local coffee, bakery and restaurant recs, crazy stories from buyers and sellers, and honest real estate tips.
 ---
 <section class="page-hero">
   <div class="container">
-    <p class="eyebrow">the journal</p>
-    <h1>Stories &amp; <em>honest takes.</em></h1>
-    <p>Buying and selling tips, what it's really like to live here, and the questions people are too shy to ask.</p>
+    <p class="eyebrow">The Journal</p>
+    <h1>Recs, stories <em>&amp; tips.</em></h1>
+    <p>Where I eat and drink coffee, the crazy things that happen when people buy and sell homes, and plain answers to real estate questions.</p>
   </div>
 </section>
+
+{% assign cats = "recs|My Recs|Coffee shops, bakeries, restaurants, and fun stuff to do. The places I actually go.;stories|Crazy Stories|Real moments from buyers and sellers (names changed). If you feel a little crazy right now, read these. You're in good company.;tips|Tips|Buying and selling, explained in plain English." | split: ";" %}
+{% assign covers = "ph-meadow,ph-glass,ph-water,ph-linen" | split: "," %}
+
 <section>
   <div class="container">
-    <div class="post-grid">
-      {% assign covers = "ph-meadow,ph-glass,ph-water,ph-linen" | split: "," %}
-      {% for post in site.posts %}
-      {% assign i = forloop.index0 | modulo: 4 %}
-      <a href="{{ post.url | relative_url }}" class="post-card">
-        <div class="photo {{ post.cover | default: covers[i] }}"></div>
-        <p class="eyebrow">{{ post.category | default: "Real estate" }} · {{ post.date | date: "%b %-d, %Y" }}</p>
-        <h3>{{ post.title }}</h3>
-        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 }}</p>
-        <span class="more">read it</span>
-      </a>
-      {% endfor %}
+    <div class="tabs">
+      <button class="tab active" data-cat="all">Everything</button>
+      <button class="tab" data-cat="recs">My Recs</button>
+      <button class="tab" data-cat="stories">Crazy Stories</button>
+      <button class="tab" data-cat="tips">Tips</button>
     </div>
+
+    {% for c in cats %}
+      {% assign parts = c | split: "|" %}
+      {% assign key = parts[0] %}{% assign name = parts[1] %}
+      {% assign posts = site.posts | where: "category", name %}
+      <div class="cat-block" id="{{ key }}" data-cat="{{ key }}" style="margin-bottom:90px">
+        <div class="section-head" style="margin-bottom:30px">
+          <h2>{{ name }}</h2>
+          <p class="cat-intro">{{ parts[2] }}</p>
+        </div>
+        {% if posts.size > 0 %}
+        <div class="post-grid">
+          {% for post in posts %}
+          {% assign i = forloop.index0 | modulo: 4 %}
+          <a href="{{ post.url | relative_url }}" class="post-card">
+            <div class="photo {{ post.cover | default: covers[i] }}"></div>
+            <p class="eyebrow">{{ post.date | date: "%b %-d, %Y" }}</p>
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 }}</p>
+            <span class="more">read it</span>
+          </a>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty">The first one's coming soon. Have a question you want answered? <a href="{{ '/#contact' | relative_url }}">Ask me.</a></div>
+        {% endif %}
+      </div>
+    {% endfor %}
   </div>
 </section>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.tab'), blocks = document.querySelectorAll('.cat-block');
+  function show(cat) {
+    tabs.forEach(function (t) { t.classList.toggle('active', t.dataset.cat === cat); });
+    blocks.forEach(function (b) { b.style.display = (cat === 'all' || b.dataset.cat === cat) ? '' : 'none'; });
+  }
+  tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.cat); history.replaceState(null, '', t.dataset.cat === 'all' ? location.pathname : '#' + t.dataset.cat); }); });
+  var h = location.hash.replace('#', '');
+  if (['recs', 'stories', 'tips'].indexOf(h) > -1) show(h);
+})();
+</script>

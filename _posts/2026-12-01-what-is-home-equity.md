@@ -1,7 +1,7 @@
 ---
 title: "What Is Home Equity, and How Can You Use It?"
 description: "Learn what home equity is, how it grows, and smart ways homeowners use it, from selling and moving up to renovating or consolidating debt."
-category: Homeowners
+category: Tips
 ---
 
 If you own a home, you're likely building wealth without even thinking about it. That wealth is called **home equity**, and understanding it can open up some powerful options.

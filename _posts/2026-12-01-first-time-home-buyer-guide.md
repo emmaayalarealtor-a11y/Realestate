@@ -1,7 +1,7 @@
 ---
 title: "The First-Time Home Buyer's Guide: 7 Steps from Dreaming to Closing"
 description: "Buying your first home? Here's a simple, step-by-step guide to the home buying process, from budgeting and pre-approval to closing day."
-category: Buying
+category: Tips
 ---
 
 Buying your first home is exciting, and it can also feel overwhelming. The good news? The process is much simpler when you know what's coming. Here's a step-by-step look at how buying a home works, so you can move forward with confidence.

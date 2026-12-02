@@ -1,88 +1,82 @@
 ---
 layout: default
 title: Emma Ayala | Tennessee Realtor
-description: Emma Ayala, Tennessee realtor. Real homes, real talk, and zero judgment, whether you're moving to Tennessee or moving across town.
+description: Emma Ayala, Tennessee realtor. Buying, selling, or moving here from somewhere else, ask me anything. I don't judge.
 hero_header: true
 ---
 {% assign a = site.agent %}
 <section class="hero photo ph-meadow">
   <div class="container hero-inner">
-    <p class="eyebrow">Tennessee real estate · minus the fluff</p>
-    <h1>Real homes.<br><em>Real talk.</em></h1>
-    <p>Moving to Tennessee, moving up, or just moving on, I'm here to make it simple. Ask me anything. I've heard it all, and I never judge.</p>
+    <p class="eyebrow">Emma Ayala · Tennessee Realtor</p>
+    <h1>Let's find<br><em>your place.</em></h1>
+    <p>Buying, selling, or moving here from somewhere else. Ask me anything. I've heard it all, and I don't judge.</p>
     <div class="btn-row">
       <a href="{{ a.zillow_url }}" class="btn btn-gold" target="_blank" rel="noopener">browse homes with me</a>
-      <a href="#contact" class="btn btn-ghost">or just say hi</a>
+      <a href="#contact" class="btn btn-ghost">say hi</a>
     </div>
   </div>
 </section>
 
-<section class="statement">
-  <div class="container">
-    <p class="eyebrow">first things first</p>
-    <h2>You can tell me <em>anything.</em> Your budget, your timeline, your "is this crazy?" ideas.</h2>
-    <p>No sales pitch, no pressure. Just honest answers from someone who knows this area and actually wants you to love where you land.</p>
-  </div>
-</section>
-
-<section class="photo-strip" style="padding-top:0">
-  <div class="container">
-    <div class="photo-row">
-      <div class="photo ph-glass"><span class="photo-label">[home photo]</span></div>
-      <div class="photo ph-water"><span class="photo-label">[lifestyle photo]</span></div>
-      <div class="photo ph-linen"><span class="photo-label">[interior photo]</span></div>
-    </div>
-    <div class="caption-row">
-      <p>Homes with room to breathe.</p>
-      <p>Porches, creeks, big skies, small towns, and the quiet you came here for.</p>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="about bg-linen">
+<section id="about" class="about">
   <div class="container about-grid">
     <div class="portrait photo ph-linen"><span class="photo-label">[your photo]</span></div>
     <div>
-      <p class="eyebrow">hey, I'm Emma</p>
-      <h2>Down to earth. <em>Straight with you.</em> Always figuring it out.</h2>
-      <p>I'm not the realtor in the stiff headshot who talks in sales speak. I'm the one you text at 10pm with a weird question, and I'll actually answer it.</p>
-      <p>Whatever your situation (first home, fresh start, credit you're nervous about, a move across the country), bring it to me. There's always a way forward, and we'll find it together.</p>
-      <p>[Add a line or two about you: how long you've been in Tennessee, the towns you know best, your brokerage.]</p>
-      <p class="signature">— Emma</p>
+      <p class="eyebrow">Hey, I'm Emma</p>
+      <h2>You can tell me anything. <em>I'll figure it out.</em></h2>
+      <p>Your budget, your timeline, your credit, your "is this crazy?" idea. Bring it to me. There's almost always a way, and I'll be straight with you about it.</p>
+      <p>[A line or two about you: how long you've been in Tennessee, the towns you know best, your brokerage.]</p>
       <a href="#contact" class="btn btn-dark">let's talk</a>
     </div>
+  </div>
+</section>
+
+<section class="bg-linen">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Selling</p>
+      <h2 class="callout" style="font-size:clamp(2.2rem,4vw,3.4rem)">Selling doesn't have to be like this.</h2>
+      <ul class="checklist">
+        <li>Strangers walking through your house every weekend</li>
+        <li>A big sign in the yard and the whole street asking questions</li>
+        <li>Months of keeping everything spotless, just in case</li>
+      </ul>
+      <p class="callout">Don't want your neighbors to know you're moving? <em>Let's keep it quiet.</em></p>
+      <p style="color:var(--soft);margin-bottom:28px">I'll walk you through your options for selling without the circus, and help you pick what works for you.</p>
+      <a href="#contact" class="btn btn-solid">talk to me about selling</a>
+    </div>
+    <div class="photo ph-glass"><span class="photo-label">[home photo]</span></div>
   </div>
 </section>
 
 <section>
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow">how I can help</p>
-      <h2>Wherever you're at, <em>let's start there.</em></h2>
+      <p class="eyebrow">How I can help</p>
+      <h2>Start <em>wherever you are.</em></h2>
     </div>
     <div class="services">
       <a href="{{ a.zillow_url }}" class="service" target="_blank" rel="noopener">
         <span class="num">01</span>
         <h3>Buying</h3>
-        <p>Browse homes with me as your agent. I'll handle tours, offers, and the stressful parts, and keep it real about what's worth it.</p>
+        <p>Browse homes with me as your agent. I'll set up tours, write your offer, and tell you honestly if a house isn't worth it.</p>
         <span class="go">browse homes →</span>
       </a>
       <a href="#contact" class="service">
         <span class="num">02</span>
         <h3>Selling</h3>
-        <p>Pricing that makes sense, photos that make people stop scrolling, and someone in your corner when the offers come in.</p>
+        <p>Pricing that makes sense, great photos, and someone in your corner when the offers come in.</p>
         <span class="go">let's talk →</span>
       </a>
       <a href="{{ '/blog/' | relative_url }}" class="service">
         <span class="num">03</span>
-        <h3>Moving to TN</h3>
-        <p>Coming from out of state? I'll give you the honest local rundown on towns, commutes, and costs before you ever book a flight.</p>
+        <h3>Moving here</h3>
+        <p>Coming from out of state? I'll tell you what each town is really like before you ever book a flight.</p>
         <span class="go">read the journal →</span>
       </a>
       <a href="{{ '/home-equity-calculator/' | relative_url }}" class="service">
         <span class="num">04</span>
         <h3>Your equity</h3>
-        <p>Already own a home? See what it could be worth to you, in about thirty seconds.</p>
+        <p>Already own? See what your home could be worth to you in about thirty seconds.</p>
         <span class="go">try the calculator →</span>
       </a>
     </div>
@@ -92,44 +86,29 @@ hero_header: true
 <section class="bg-moss on-dark">
   <div class="container">
     <div class="section-head">
-      <p class="eyebrow">moving to tennessee?</p>
-      <h2 style="color:var(--bone)">The stuff the listings <em>won't tell you.</em></h2>
-      <p>Local knowledge is the whole point. Here's what I'll walk you through.</p>
+      <p class="eyebrow">Want to live here?</p>
+      <h2 style="color:var(--bone)">I know <em>all the spots.</em></h2>
+      <p style="font-size:1.1rem">I've probably been to every coffee shop, bakery, and cool-looking restaurant around here. My journal has my recs, plus some crazy stories from buyers and sellers that'll make you feel a lot less crazy.</p>
     </div>
-    <div class="tn-grid">
-      <div class="tn-item">
-        <h3>Where you'll fit</h3>
-        <p>Small-town quiet, lake life, or close to the city. I'll help you match the town to the life you actually want.</p>
-      </div>
-      <div class="tn-item">
-        <h3>What it really costs</h3>
-        <p>Taxes, insurance, utilities, HOAs. The real monthly number, not just the list price.</p>
-      </div>
-      <div class="tn-item">
-        <h3>What to look out for</h3>
-        <p>Flood zones, well and septic, long commutes, land that looks great until it rains. I'll flag it before you fall in love.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head">
-      <p class="eyebrow">the journal</p>
-      <h2>Stories, tips, <em>and honest takes.</em></h2>
-    </div>
-    <div class="post-grid">
-      {% assign covers = "ph-meadow,ph-glass,ph-water" | split: "," %}
-      {% for post in site.posts limit:3 %}
-      <a href="{{ post.url | relative_url }}" class="post-card">
-        <div class="photo {{ post.cover | default: covers[forloop.index0] }}"></div>
-        <p class="eyebrow">{{ post.category | default: "Real estate" }}</p>
-        <h3>{{ post.title }}</h3>
-        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 130 }}</p>
-        <span class="more">read it</span>
+    <div class="journal-cats">
+      <a href="{{ '/blog/#recs' | relative_url }}" class="journal-cat" style="color:var(--ink)">
+        <p class="eyebrow">My Recs</p>
+        <h3>Coffee, bakeries &amp; good food</h3>
+        <p>Where I actually go, and where I'd take you on your first weekend here.</p>
+        <span class="more">see my recs</span>
       </a>
-      {% endfor %}
+      <a href="{{ '/blog/#stories' | relative_url }}" class="journal-cat" style="color:var(--ink)">
+        <p class="eyebrow">Crazy Stories</p>
+        <h3>Real buyers. Real sellers.</h3>
+        <p>The wild, funny, and "you won't believe this" moments. You're not the only one.</p>
+        <span class="more">read the stories</span>
+      </a>
+      <a href="{{ '/blog/#tips' | relative_url }}" class="journal-cat" style="color:var(--ink)">
+        <p class="eyebrow">Tips</p>
+        <h3>Buying &amp; selling, explained</h3>
+        <p>Plain-English answers to the questions people are too shy to ask.</p>
+        <span class="more">read the tips</span>
+      </a>
     </div>
   </div>
 </section>
@@ -137,15 +116,15 @@ hero_header: true
 <section id="contact" class="bg-linen">
   <div class="container contact-grid">
     <div>
-      <p class="eyebrow">say hi</p>
+      <p class="eyebrow">Say hi</p>
       <h2>Text me. <em>Seriously.</em></h2>
-      <p>Questions big or small, a house you saw on Zillow, or just "where do I even start?" Reach out however's easiest. I'll get back to you fast.</p>
+      <p>A big question, a small question, a house you saw on Zillow, or just "where do I even start?" I'll get back to you fast.</p>
       <ul class="contact-list">
         <li>{{ a.phone }}</li>
         <li>{{ a.email }}</li>
       </ul>
     </div>
-    <form onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;font-family:var(--serif);font-size:2rem&quot;>Got it, I\'ll be in touch soon.</p>';">
+    <form onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;font-family:var(--serif);font-size:2rem&quot;>Got it. I\'ll be in touch soon.</p>';">
       <input type="text" placeholder="your name" required />
       <input type="email" placeholder="email" required />
       <input type="tel" placeholder="phone (optional)" />
