@@ -1,0 +1,37 @@
+{% assign all = "01,02,03,04,05,06,07,08,09,10,11,12,13,14,15,16" | split: "," %}
+<div class="flip">
+  <div class="flip-track" id="track">
+    {% for p in all limit: include.pages %}
+    <div class="flip-page"><img src="{{ '/assets/guides/' | append: include.folder | append: '/page-' | append: p | append: '.jpg' | relative_url }}" alt="{{ include.title }} page {{ forloop.index }}" loading="{% if forloop.index < 3 %}eager{% else %}lazy{% endif %}"></div>
+    {% endfor %}
+  </div>
+  <button class="flip-btn prev" id="prev" aria-label="Previous page">←</button>
+  <button class="flip-btn next" id="next" aria-label="Next page">→</button>
+</div>
+<div class="flip-bar">
+  <span id="count">1 / {{ include.pages }}</span>
+  <span class="hint">Swipe or use the arrows</span>
+  <a href="{{ '/assets/guides/' | append: include.pdf | relative_url }}" class="btn btn-solid" download>Download the PDF</a>
+</div>
+<script>
+(function () {
+  var track = document.getElementById('track'), pages = track.children, n = pages.length;
+  var count = document.getElementById('count');
+  function perView() { return window.innerWidth >= 900 ? 2 : 1; }
+  function current() { return Math.round(track.scrollLeft / pages[0].offsetWidth); }
+  function go(i) { i = Math.max(0, Math.min(n - 1, i)); track.scrollTo({ left: pages[i].offsetLeft - track.offsetLeft, behavior: 'smooth' }); }
+  function update() {
+    var i = current(), pv = perView(), last = Math.min(n, i + pv);
+    count.textContent = (pv > 1 && last > i + 1 ? (i + 1) + '–' + last : (i + 1)) + ' / ' + n;
+  }
+  document.getElementById('prev').onclick = function () { go(current() - perView()); };
+  document.getElementById('next').onclick = function () { go(current() + perView()); };
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') go(current() + perView());
+    if (e.key === 'ArrowLeft') go(current() - perView());
+  });
+  track.addEventListener('scroll', function () { window.requestAnimationFrame(update); });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
