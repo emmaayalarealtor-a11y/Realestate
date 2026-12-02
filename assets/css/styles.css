@@ -272,3 +272,5 @@ body::after { opacity: .05; }
   .split, .journal-cats { grid-template-columns: 1fr; gap: 40px; }
   .split .photo { aspect-ratio: 4/3; }
 }
+
+.checklist.good li::before { content: "✓"; color: var(--olive); }

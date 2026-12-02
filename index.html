@@ -25,7 +25,7 @@ hero_header: true
       <h2>You can tell me anything.</h2>
       <p>Credit you're nervous about. A timeline that doesn't make sense. A situation you haven't told anyone else about yet. I've heard it, and I don't judge.</p>
       <p>Here's the thing: there's almost always a way. My job is to find it, and to be honest with you when something isn't worth it.</p>
-      <p>I'm also a writer. I spend a lot of my time telling the stories of the people building businesses across East Tennessee, so I know this area past the listings.</p>
+      <p>I have a background in marketing from ETSU, and I'm also a writer. I spend a lot of time telling the stories of people building businesses across East Tennessee, so I know this area well beyond the listings.</p>
       <a href="#contact" class="btn btn-dark">Let's talk</a>
     </div>
   </div>
@@ -35,14 +35,14 @@ hero_header: true
   <div class="container split">
     <div>
       <p class="eyebrow">Selling</p>
-      <h2 class="callout" style="font-size:clamp(2.2rem,4vw,3.4rem)">It doesn't have to be like this.</h2>
-      <ul class="checklist">
-        <li>Strangers walking through your house every weekend</li>
-        <li>A sign in the yard and the whole street asking questions</li>
-        <li>Months of keeping everything spotless, just in case</li>
+      <h2 class="callout" style="font-size:clamp(2.2rem,4vw,3.4rem)">Priced with data. Marketed with purpose.</h2>
+      <p style="color:var(--soft)">I price homes using real market data, not guesswork. Then I market them hard. I have a background in marketing from ETSU, and I put it to work on every home I list.</p>
+      <ul class="checklist good">
+        <li>A pricing strategy based on recent sales and current market data</li>
+        <li>Professional photos and a marketing plan built around your home</li>
+        <li>Regular updates, so you always know where things stand</li>
+        <li>Strong negotiation when the offers come in</li>
       </ul>
-      <p class="callout">Don't want your neighbors to know you're moving?</p>
-      <p style="color:var(--soft);margin-bottom:28px">That's fine. Let's talk about your options and find the one that works for you.</p>
       <a href="#contact" class="btn btn-solid">Talk to me about selling</a>
     </div>
     <div class="photo ph-glass"><span class="photo-label">[home photo]</span></div>
@@ -65,7 +65,7 @@ hero_header: true
       <a href="#contact" class="service">
         <span class="num">02</span>
         <h3>Selling</h3>
-        <p>A fair price, good photos, and someone in your corner when the offers come in.</p>
+        <p>Pricing backed by market data, professional marketing, and strong negotiation.</p>
         <span class="go">Let's talk →</span>
       </a>
       <a href="{{ '/blog/' | relative_url }}" class="service">
@@ -159,17 +159,17 @@ hero_header: true
       </ul>
     </div>
     <form onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;font-family:var(--serif);font-size:2rem&quot;>Got it. I\'ll be in touch soon.</p>';">
-      <input type="text" placeholder="Name" required />
-      <input type="email" placeholder="Email" required />
-      <input type="tel" placeholder="Phone (optional)" />
-      <select>
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="tel" name="phone" placeholder="Phone (optional)" />
+      <select name="interest">
         <option>What can I help with?</option>
         <option>Buying a home</option>
         <option>Selling my home</option>
         <option>Moving to East Tennessee</option>
         <option>Just have a question</option>
       </select>
-      <textarea placeholder="Tell me what's going on"></textarea>
+      <textarea name="message" placeholder="Tell me what's going on"></textarea>
       <button type="submit" class="btn btn-solid">Send</button>
     </form>
   </div>
