@@ -7,7 +7,7 @@ hero_header: true
 {% assign a = site.agent %}
 <section class="hero photo ph-meadow">
   <div class="container hero-inner">
-    <p class="eyebrow">Emma Ayala · Realtor · East Tennessee</p>
+    <p class="eyebrow">Emma Ayala · Realtor · Property Executives · East Tennessee</p>
     <h1>Find your place<br><em>in East Tennessee.</em></h1>
     <p>Buying, selling, or moving here from somewhere else. I'll tell you the truth, I won't judge you, and I'll help you figure it out.</p>
     <div class="btn-row">
@@ -200,9 +200,10 @@ hero_header: true
       <h2>Let's talk.</h2>
       <p>Big question, small question, a house you saw on Zillow, or just "where do I even start?" Text me or fill this out. I'll get back to you.</p>
       <ul class="contact-list">
-        <li>{{ a.phone }}</li>
-        <li>{{ a.email }}</li>
+        <li><a href="tel:4238305657">{{ a.phone }}</a></li>
+        <li><a href="mailto:{{ a.email }}">{{ a.email }}</a></li>
       </ul>
+      <p style="margin-top:24px;font-size:.9rem;color:var(--muted)">Emma Ayala, Realtor with {{ a.brokerage }}<br>{{ a.office }}</p>
     </div>
     <form onsubmit="event.preventDefault(); this.innerHTML='<p style=&quot;font-family:var(--serif);font-size:2rem&quot;>Got it. I\'ll be in touch soon.</p>';">
       <input type="text" name="name" placeholder="Name" required />

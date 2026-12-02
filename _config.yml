@@ -10,6 +10,8 @@ agent:
   name: Emma Ayala
   area: "East Tennessee"
   brokerage: "Property Executives"
+  brokerage_phone: ""   # office phone for Property Executives
+  brokerage_url: "https://www.propertyexecutivestn.com"
   phone: "(423) 830-5657"
   email: "emmaayala.realtor@gmail.com"
   office: "2694 Boones Creek Rd, Suite 4, Johnson City, TN 37615"

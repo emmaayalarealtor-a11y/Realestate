@@ -13,7 +13,8 @@
   <div class="container footer-grid">
     <div>
       <p class="logo">Emma Ayala</p>
-      <p>Real estate in {{ a.area }}.<br>{{ a.brokerage }}</p>
+      <p>Real estate in {{ a.area }}.</p>
+      <p style="margin-top:14px">Brokered by <a href="{{ a.brokerage_url }}" target="_blank" rel="noopener" style="text-decoration:underline">{{ a.brokerage }}</a><br>{{ a.office }}{% if a.brokerage_phone != "" %}<br>Office: {{ a.brokerage_phone }}{% endif %}</p>
     </div>
     <div>
       <h4>Reach me</h4>
