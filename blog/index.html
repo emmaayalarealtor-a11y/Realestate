@@ -6,12 +6,12 @@ description: Emma Ayala's Tennessee journal. Local coffee, bakery and restaurant
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow">The Journal</p>
-    <h1>Recs, stories <em>&amp; tips.</em></h1>
+    <h1>Recs, stories <em>&amp; guides.</em></h1>
     <p>Where I eat and drink coffee, the crazy things that happen when people buy and sell homes, and plain answers to real estate questions.</p>
   </div>
 </section>
 
-{% assign cats = "recs|My Recs|Coffee shops, bakeries, restaurants, and fun stuff to do. The places I actually go.;stories|Crazy Stories|Real moments from buyers and sellers (names changed). If you feel a little crazy right now, read these. You're in good company.;tips|Tips|Buying and selling, explained in plain English." | split: ";" %}
+{% assign cats = "recs|My Recs|Coffee shops, bakeries, restaurants, and fun stuff to do. The places I actually go.;stories|Crazy Stories|Real moments from buyers and sellers (names changed). If you feel a little crazy right now, read these. You're in good company.;tips|Buying & Selling Explained|Buyer guides, seller guides, FSBO tips, and plain-English answers. I keep up with market trends for both buying and selling." | split: ";" %}
 {% assign covers = "ph-meadow,ph-glass,ph-water,ph-linen" | split: "," %}
 
 <section>
@@ -20,7 +20,7 @@ description: Emma Ayala's Tennessee journal. Local coffee, bakery and restaurant
       <button class="tab active" data-cat="all">Everything</button>
       <button class="tab" data-cat="recs">My Recs</button>
       <button class="tab" data-cat="stories">Crazy Stories</button>
-      <button class="tab" data-cat="tips">Tips</button>
+      <button class="tab" data-cat="tips">Buying &amp; Selling Explained</button>
     </div>
 
     {% for c in cats %}

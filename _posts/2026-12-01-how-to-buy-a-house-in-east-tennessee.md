@@ -1,7 +1,7 @@
 ---
 title: "How to Buy a House in East Tennessee: A Step-by-Step Guide"
 description: "How to buy a house in East Tennessee, step by step. Budgeting, pre-approval, finding homes, making an offer, and what's different about buying here, from an East TN realtor."
-category: Tips
+category: Buying & Selling Explained
 cover: ph-glass
 ---
 
