@@ -1,5 +1,5 @@
 title: Emma Ayala | Realtor
-description: Emma Ayala, Realtor. Helping buyers and sellers in [Your City / Area] buy and sell with confidence.
+description: Emma Ayala, Realtor. Helping buyers and sellers in Tennessee. Real homes, real talk, zero judgment.
 author: Emma Ayala
 url: "https://emmaayalarealtor-a11y.github.io"
 baseurl: "/Realestate"   # change to "" when you add a custom domain
@@ -8,7 +8,7 @@ lang: en_US
 # Site-wide details (edit these and every page updates)
 agent:
   name: Emma Ayala
-  area: "[Your City / Area]"
+  area: "Tennessee"
   brokerage: "[Brokerage Name]"
   phone: "[Your phone number]"
   email: "[Your email]"

@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Home Search
-description: Search homes for sale with Emma Ayala as your agent.
+title: Find a Home
+description: Browse Tennessee homes for sale with Emma Ayala as your agent.
 ---
 {% assign a = site.agent %}
 <section class="page-hero">
   <div class="container">
-    <p class="eyebrow">Find Your Home</p>
-    <h1>Search Homes for Sale</h1>
-    <p>Browse every home on the market, and have a local expert on your side when you find the one.</p>
+    <p class="eyebrow">find a home</p>
+    <h1>Let's find <em>your place.</em></h1>
+    <p>Browse everything on the market, and have someone real in your corner when you find the one.</p>
   </div>
 </section>
 
@@ -16,20 +16,20 @@ description: Search homes for sale with Emma Ayala as your agent.
   <div class="container">
     <div class="search-grid">
       <div class="search-card">
-        <p class="eyebrow">Browse on Zillow</p>
-        <h3>Search with Me as Your Agent</h3>
-        <p>Search homes on Zillow through my link. When you find one you love, I'll be your agent for tours, offers, and everything after.</p>
-        <a href="{{ a.zillow_url }}" class="btn btn-gold" target="_blank" rel="noopener">Start Your Search</a>
+        <div class="photo ph-glass"></div>
+        <p class="eyebrow">browse on zillow</p>
+        <h3>Search with me <em>as your agent</em></h3>
+        <p>Scroll homes on Zillow through my link. When something catches your eye, I'll set up the tour and handle everything after.</p>
+        <a href="{{ a.zillow_url }}" class="btn btn-solid" target="_blank" rel="noopener">start browsing</a>
       </div>
       <div class="search-card">
-        <p class="eyebrow">Personal Search</p>
-        <h3>Let Me Search for You</h3>
-        <p>Tell me what you're looking for, and I'll send you new listings that match, sometimes before they hit the big sites.</p>
-        <a href="{{ '/#contact' | relative_url }}" class="btn btn-dark">Tell Me What You Want</a>
+        <div class="photo ph-meadow"></div>
+        <p class="eyebrow">or let me look</p>
+        <h3>Tell me what <em>you want</em></h3>
+        <p>Acreage, a porch, a pool, under a certain price, a short drive to work. Tell me, and I'll send you homes that actually fit.</p>
+        <a href="{{ '/#contact' | relative_url }}" class="btn btn-dark">tell me what you want</a>
       </div>
     </div>
-
-    <!-- IDX: when you sign up with an IDX provider, paste their embed code here
-         to show live MLS listings directly on this page. -->
+    <!-- IDX: paste your IDX provider's embed code here to show live MLS listings on this page. -->
   </div>
 </section>

@@ -1,24 +1,27 @@
 ---
 layout: default
-title: Blog
-description: Real estate tips, market updates, and stories from Emma Ayala, Realtor.
+title: Journal
+description: Honest real estate tips, Tennessee local knowledge, and stories from Emma Ayala, Realtor.
 ---
 <section class="page-hero">
   <div class="container">
-    <p class="eyebrow">The Blog</p>
-    <h1>Market Insights &amp; Stories</h1>
-    <p>Buying and selling tips, local market updates, and real stories from the neighborhoods I love.</p>
+    <p class="eyebrow">the journal</p>
+    <h1>Stories &amp; <em>honest takes.</em></h1>
+    <p>Buying and selling tips, what it's really like to live here, and the questions people are too shy to ask.</p>
   </div>
 </section>
 <section>
   <div class="container">
     <div class="post-grid">
+      {% assign covers = "ph-meadow,ph-glass,ph-water,ph-linen" | split: "," %}
       {% for post in site.posts %}
+      {% assign i = forloop.index0 | modulo: 4 %}
       <a href="{{ post.url | relative_url }}" class="post-card">
-        <p class="eyebrow">{{ post.category | default: "Real Estate Tips" }} · {{ post.date | date: "%b %-d, %Y" }}</p>
+        <div class="photo {{ post.cover | default: covers[i] }}"></div>
+        <p class="eyebrow">{{ post.category | default: "Real estate" }} · {{ post.date | date: "%b %-d, %Y" }}</p>
         <h3>{{ post.title }}</h3>
-        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 160 }}</p>
-        <span class="more">Read More →</span>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 }}</p>
+        <span class="more">read it</span>
       </a>
       {% endfor %}
     </div>
